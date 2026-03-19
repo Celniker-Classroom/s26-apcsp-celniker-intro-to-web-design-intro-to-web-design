@@ -1,1 +1,160 @@
+:root {
+  --main-accent-color: #013852;
+}
 
+body{
+    font-family:'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background-image: linear-gradient(rgb(156, 203, 221), rgb(67, 135, 224));
+    color: var(--main-accent-color);
+    padding: 10px;
+}
+
+#container{
+    max-width: 800px;
+    min-width: 400px;
+    margin: 20px auto;
+}
+
+/* below specific to certain parts of the page ONLY */
+
+@media (max-width: 1200px) {
+  #container {
+    max-width: 1000px;
+  }
+  img {
+    width: 250px;
+  }
+  .titlebox {
+    font-size: 24px;
+  }
+}
+
+@media (max-width: 992px) {
+  #container {
+    max-width: 90%;
+  }
+  img {
+    width: 200px;
+  }
+  .titlebox {
+    font-size: 20px;
+  }
+  .titlebox2 {
+    font-size: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  #container {
+    max-width: 100%;
+    min-width: unset;
+    padding: 5px;
+  }
+  img {
+    width: 100%;
+    max-width: 350px;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+  }
+  .titlebox {
+    font-size: 16px;
+    text-align: center;
+  }
+  .titlebox2 {
+    font-size: 10px;
+    text-align: center;
+  }
+  .paragraph {
+    font-size: 1em;
+  }
+}
+
+img {
+    border-radius: 15px;
+    width: 300px;
+    margin-bottom: 10px;
+}
+
+a:link {
+    color:rgb(144, 203, 226);
+    background-color: #013852; 
+    border-radius: 8px;
+    max-width:400px;
+    padding:10px;
+    text-decoration:none;
+}
+
+a:visited {
+  color: #098b40;
+}
+
+a:hover {
+  text-decoration:underline;
+}
+
+#pic1 {
+    float: left;
+    margin-right: 20px;
+}
+
+#pic2 {
+    float: right;
+    margin-left: 20px;
+}
+
+#pic3 {
+    float: left;
+    margin-right: 20px;
+}
+
+h3 {
+    clear: both;
+    padding-top: 20px;
+}
+
+.titlebox {
+  background-color: #013852; 
+  color: rgb(131, 197, 223);
+  font-size: 30px;
+  padding: 5px;
+  margin: 20px auto;
+  max-width: 800px;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.titlebox2 {
+  background-color: #013852; 
+  color: rgb(131, 197, 223);
+  padding: 15px;
+  margin: 10px auto;
+  max-width: 800px;
+  text-align: center;
+  border-radius: 28px;
+  font-style: italic;
+  font-size: 13px;
+}
+
+.paragraph{
+    color:#013852;
+}
+
+.funfacts {
+    background-color: #013852; 
+    color: rgb(131, 197, 223);
+    padding-top:0px;
+    padding-bottom:10px;
+    margin: 20px auto;
+    max-width: 400px;
+    border-radius: 28px;
+    text-align: center;
+    font-size: 16px;
+    line-height: 24px;
+}
+
+.footer {
+    text-align: center;
+    font-style: italic;
+    padding-top: 0px;
+}
