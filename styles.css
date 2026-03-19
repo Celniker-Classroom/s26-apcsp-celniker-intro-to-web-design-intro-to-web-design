@@ -1,1 +1,210 @@
+h1 {
+    font-size: 48px;
+    font-weight: bold;
+    color: darkblue;
+    text-align: center;
+    margin-top: 50px;
+}
 
+h2 {
+    font-size: 24px;
+    font-style: italic;
+    color: slateblue;
+    text-align: center;
+    margin-top: 20px;
+}
+
+h3{
+    font-size: 24px;
+    font-style: bold;
+    color: slateblue;
+    text-align: left;
+    margin-left: 40px;
+}
+
+head{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: cornflowerblue;
+    line-height: 1.5;
+    text-align: left;
+    margin-left: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+p{
+    font-size: 16px;
+    color: black;
+    margin-top: 20px;
+    margin-left: 40px;
+    word-wrap: break-word; 
+    width: 800px; 
+}
+
+.container img{
+    width: 25%;
+    height: auto;
+    object-fit: contain;
+    margin-top: -40vh;
+    margin-right: 5%;
+    margin-left: 5%;
+}
+
+#xc-image{
+    width: 300px;
+    height: auto;
+}
+
+.big_shape{
+    width: 55%;
+    height: auto;
+    background-color: lightblue;
+    margin-top: 2vw;
+    border-radius: 2vw;
+    padding-left: 0.5%;
+    padding-right: 4%;
+    padding-bottom: 0.5%;
+    padding-top: 0.5%;
+    min-height: 100px;
+    max-height: 1000px;
+    margin-bottom: 2vw;
+    border-radius: 1vw
+}
+
+.big_shape p{
+    width: 90%;
+    height: auto;
+    min-height: 100px;
+    max-height: 400px;
+    margin-right: 5%;
+    margin-bottom: 5%
+}
+
+.big_shape h3{
+    text-decoration: underline;
+}
+
+.hover-link{
+    color: blue;
+    text-decoration: none;
+    font-weight: normal;
+}
+
+.hover-link:hover{
+    color: blue;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+
+.container{
+    width: 90vw;
+    margin: 0 auto;
+    height: auto;
+    background-color: cornflowerblue;
+    overflow: hidden;
+}
+
+#contact-button {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: blue;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+#floatright{
+    float: right;
+}
+
+#violint{
+    float: left;
+    margin-top: 5%;
+    margin-left: 5%;
+    object-fit: contain;
+}
+
+#hero-image{
+    width: 30%;
+    height: auto;
+    object-fit: contain;
+    margin-top: -30vh;
+    float: right
+}
+
+#contact-button{
+    margin-left: 4vw;
+    margin-bottom: 4vh;
+}
+
+.header{
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    margin-right: 2.5%;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+@media screen and (min-width: 1500px) {
+  .container {
+    width: 1200px; 
+    height: auto;
+  }
+}
+
+.container-small{
+    float: left;
+    margin-left: 15%;
+    width: 70vw;
+    margin: 0 auto;
+    height: auto;
+    background-color: cornflowerblue;
+    overflow: hidden;
+}
+
+@media screen and (max-width: 1100px) {
+.sidebar{
+    display: none;
+}
+.sidebar h3{
+    display: none;
+}
+.sidebar p{
+    display: none;
+}
+}
+
+@media screen and (min-width: 1100px) {
+  .sidebar {
+    width: 240px; 
+    height: auto;
+  }
+}
+
+.sidebar{
+    float: right;
+    margin-right: 5%;
+    width: 15vw;
+    height: auto;
+    background-color: lightblue;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.sidebar text{
+    font-size: 16px;
+    color: black;
+    margin-top: 20px;
+    word-wrap: break-word; 
+    width: 90%;
+    height: auto;
+}
